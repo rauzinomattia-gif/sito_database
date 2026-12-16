@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registrati</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="auth">
+    <form class="box" method="post" action="/signup">
+        <h1>Registrati</h1>
+        <p id="messaggio"></p>
+        <input name="username" placeholder="Username" required maxlength="50">
+        <input name="email" type="email" placeholder="Email" required>
+        <input name="password" type="password" placeholder="Password (min. 8 caratteri)" required minlength="8">
+        <button type="submit">Crea account</button>
+        <p>Hai già un account? <a href="/signin">Accedi</a></p>
+    </form>
+    <script>
+        const p = new URLSearchParams(location.search);
+        const m = document.getElementById("messaggio");
+        m.textContent = p.get("errore") || p.get("ok") || "";
+        m.className = p.get("errore") ? "errore" : "ok";
+    </script>
+</body>
+</html>
