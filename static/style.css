@@ -1,0 +1,55 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+    padding: 2rem;
+}
+
+h1 {
+    margin: 0 0 1.5rem;
+    font-size: 1.8rem;
+}
+
+/* contenitore con scroll: utile perché le colonne sono tante */
+.contenitore {
+    max-height: 75vh;
+    overflow: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+th, td {
+    padding: 10px 14px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+th {
+    position: sticky;
+    top: 0;                      /* l'intestazione resta visibile scorrendo */
+    background: #2563eb;
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+}
+
+td {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:nth-child(even) td {
+    background: #f8fafc;         /* righe alternate */
+}
+
+tr:hover td {
+    background: #dbeafe;         /* evidenzia la riga sotto il mouse */
+}
